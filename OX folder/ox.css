@@ -1,0 +1,27 @@
+body {
+  background-color: #d1d1d1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 680px;
+  width: 100%;
+}
+.container {
+}
+.rowdiv {
+  display: flex;
+  justify-content: center;
+  align-items: start;
+}
+.div {
+  margin: 4px;
+  background-color: #fff;
+  height: 75px;
+  width: 70px;
+}
+.score {
+  margin-bottom: 80px;
+  margin-left: 70px;
+  height: 60px;
+  width: 90px;
+}
